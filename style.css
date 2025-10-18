@@ -1,0 +1,238 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url("./Montserrat-Bold.woff") format("woff");
+}
+
+@font-face {
+    font-family: "monoblock";
+    src: url("./Monocraft.woff") format("woff");
+}
+
+@media (min-width: 1000px) {
+    .info-card {
+        display: flex;
+        width: 310px;
+        height: 300px;
+        color: black;
+        background-color: azure;
+        border: 2px solid black;
+        border-radius: 6px;
+        box-shadow: 10px 10px 10px rgb(18, 18, 18);
+        gap: 50px;
+    }
+
+
+    .info-card p {
+        margin-left: 5px;
+        font-family: "Montserrat";
+        font-size: 15px;
+    }
+
+    body {
+        background-color: #343541;
+        margin: 0;
+    }
+
+    .typing-effect {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .console {
+        font-family: monospace;
+        color: #00ff88;
+        display: flex;
+        align-items: center;
+    }
+
+    .prompt {
+        margin-right: 5px;
+    }
+
+    .typed-cursor {
+        color: #00ff88;
+    }
+
+    .typewriter {
+        font-family: "monoblock";
+        white-space: nowrap;
+        overflow: hidden;
+        border-right: 3px solid #00ff88;
+        width: 0;
+        animation: typing 5s steps(65) forwards, blink 0.7s step-end infinite alternate;
+    }
+
+    @keyframes typing {
+        from {
+            width: 0
+        }
+
+        to {
+            width: 60ch
+        }
+    }
+
+    @keyframes blink {
+        50% {
+            border-color: transparent;
+        }
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 50px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 50px;
+        margin: 0;
+        max-width: 1200px;
+        padding: 20px;
+    }
+
+    .right-side {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .typing-effect {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .typewriter {
+        font-family: "monoblock";
+        color: #00ff88;
+        white-space: nowrap;
+        overflow: hidden;
+        border-right: 3px solid #00ff88;
+        animation: typing 5s steps(65) forwards, blink 0.7s step-end infinite alternate;
+    }
+
+    @keyframes typing {
+        from {
+            width: 0ch;
+        }
+
+        to {
+            width: 63ch;
+        }
+    }
+
+    @keyframes blink {
+        50% {
+            border-color: transparent;
+        }
+    }
+
+    #links a {
+        text-decoration: none;
+        color: black;
+        margin-top: 5px;
+    }
+
+    #links {
+        font-family: "Montserrat";
+        border: 2px solid black;
+        width: 310px;
+        margin-left: 20px;
+        border-radius: 6px;
+        background-color: azure;
+        color: black;
+    }
+
+    #links h3 {
+        color: black;
+        margin-left: 10px;
+    }
+
+    .links-img {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .links-img img {
+        margin-left: 10px;
+    }
+
+    #sites-footer {
+        display: flex;
+        align-items: flex-end;
+        background-color: #282931;
+        height: 100px;
+        margin-top: 300px;
+    }
+}
+
+@media(max-width: 900px) {
+    .info-card {
+        margin-top: 30px;
+        display: flex;
+        width: 320px;
+        height: 200px;
+        color: black;
+        background-color: azure;
+        border: 2px solid black;
+        border-radius: 6px;
+        box-shadow: 10px 10px 10px rgb(18, 18, 18);
+        gap: 50px;
+        margin-left: 30px;
+    }
+
+
+    .info-card p {
+        font-family: "Montserrat";
+        display: flex;
+        align-items: center;
+        margin-left: 5px;
+        font-size: 14px;
+    }
+
+    body {
+        background-color: #343541;
+        margin: 0;
+    }
+
+    #links a {
+        text-decoration: none;
+        color: black;
+        margin-top: 10px;
+    }
+
+    #links {
+        font-family: "Montserrat";
+        border: 2px solid black;
+        width: 250px;
+        margin-left: 20px;
+        border-radius: 6px;
+        background-color: white;
+        color: black;
+        margin-top: 20px;
+        margin-left: 60px;
+    }
+
+    #links h3 {
+        color: black;
+        margin-left: 10px;   
+    }
+
+
+    .links-img {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .links-img img {
+        margin-left: 5px;
+    }
+
+    .right-side {
+        display: flex;
+    }
+}
